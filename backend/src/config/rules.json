@@ -1,0 +1,18 @@
+{
+  "categories": {
+    "Security": ["security", "hack", "fraud", "breach", "unauthorized", "leak"],
+    "Billing": ["payment", "invoice", "refund", "charge"],
+    "Technical": ["error", "bug", "crash", "broken", "fail"],
+    "Account": ["login", "password", "account", "signup"],
+    "Feature Request": ["feature", "request", "add", "improve"]
+  },
+  "urgency_keywords": ["urgent", "asap", "broken", "emergency"],
+  "category_weights": {
+    "Security": 5,
+    "Technical": 3,
+    "Billing": 2,
+    "Account": 2,
+    "Feature Request": 1,
+    "Other": 1
+  }
+}
